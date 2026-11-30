@@ -602,7 +602,7 @@
   "signals": [
     {"id": "ASCENT_INT_VVT_ADVANCE_TGT_ANG", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "degrees" }, "name": "Intake VVT advance, target angle left"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1291"}, "freq": 1, "dbgfilter": { "years": [2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1291"}, "freq": 1, "dbgfilter": { "years": [2021], "from": 2023 },
   "signals": [
     {"id": "ASCENT_EXH_VVT_RETARD_TGT", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "degrees" }, "name": "Exhaust VVT retard, target angle right"}
   ]},
