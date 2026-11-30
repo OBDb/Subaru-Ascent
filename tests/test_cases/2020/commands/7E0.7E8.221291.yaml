@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221291
+test_cases:
+- expected_values:
+    ASCENT_EXH_VVT_RETARD_TGT: 0
+  response: '7E80462129132'
+- expected_values:
+    ASCENT_EXH_VVT_RETARD_TGT: 14
+  response: '7E80462129140'
+- expected_values:
+    ASCENT_EXH_VVT_RETARD_TGT: 29
+  response: 7E8046212914F
+- expected_values:
+    ASCENT_EXH_VVT_RETARD_TGT: 36
+  response: '7E80462129156'
+- expected_values:
+    ASCENT_EXH_VVT_RETARD_TGT: 38
+  response: '7E80462129158'
+- expected_values:
+    ASCENT_EXH_VVT_RETARD_TGT: 39
+  response: '7E80462129159'
