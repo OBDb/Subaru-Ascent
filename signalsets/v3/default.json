@@ -570,7 +570,7 @@
   "signals": [
     {"id": "ASCENT_MAIN_ACCEL_SENS", "path": "Movement", "fmt": { "len": 8, "max": 5.1, "div": 50, "unit": "volts" }, "name": "Main accelerator sensor"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1289"}, "freq": 1, "dbgfilter": { "years": [2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1289"}, "freq": 1, "dbgfilter": { "years": [2021], "from": 2023 },
   "signals": [
     {"id": "ASCENT_IDLE_MAF", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Idle mass air flow"}
   ]},
