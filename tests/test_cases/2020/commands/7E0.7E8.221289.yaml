@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221289
+test_cases:
+- expected_values:
+    ASCENT_IDLE_MAF: 5.36
+  response: '7E8056212890218'
