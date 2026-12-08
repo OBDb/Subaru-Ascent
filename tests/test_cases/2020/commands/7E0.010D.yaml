@@ -26,3 +26,6 @@ test_cases:
 - expected_values:
     VSS: 0
   response: 7E903410D00
+- expected_values:
+    VSS: 67
+  response: 7E903410D43
