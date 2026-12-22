@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221275
+test_cases:
+- expected_values:
+    ASCENT_THROTTLE_MOTOR_V: 13.92
+  response: 7E804621275AE
+- expected_values:
+    ASCENT_THROTTLE_MOTOR_V: 14
+  response: 7E804621275AF

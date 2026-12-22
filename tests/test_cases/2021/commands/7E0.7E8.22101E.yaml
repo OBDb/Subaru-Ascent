@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.22101E
+test_cases:
+- expected_values:
+    ASCENT_TRIP_CNT: 13188
+  response: |-
+    7E8100962101E338400
+    7E8210060EF00000000
