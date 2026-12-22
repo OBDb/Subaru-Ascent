@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221277
+test_cases:
+- expected_values:
+    ASCENT_MAIN_THROTTLE_SENS: 0.7
+  response: '7E80462127723'
+- expected_values:
+    ASCENT_MAIN_THROTTLE_SENS: 3.94
+  response: 7E804621277C5

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221290
+test_cases:
+- expected_values:
+    ASCENT_INT_VVT_ADVANCE_TGT_ANG: -25
+  response: '7E80462129019'
+- expected_values:
+    ASCENT_INT_VVT_ADVANCE_TGT_ANG: 19
+  response: '7E80462129045'

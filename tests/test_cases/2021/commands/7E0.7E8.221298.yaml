@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221298
+test_cases:
+- expected_values:
+    ASCENT_TRANS_TURBINE_SPD: 720
+  response: 7E80562129802D0
+- expected_values:
+    ASCENT_TRANS_TURBINE_SPD: 1791
+  response: 7E80562129806FF
+- expected_values:
+    ASCENT_TRANS_TURBINE_SPD: 1794
+  response: '7E8056212980702'
+- expected_values:
+    ASCENT_TRANS_TURBINE_SPD: 4332
+  response: 7E80562129810EC
