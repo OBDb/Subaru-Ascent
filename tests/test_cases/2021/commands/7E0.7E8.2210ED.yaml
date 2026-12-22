@@ -4,5 +4,5 @@ test_cases:
     ASCENT_EXH_VVT_RETARD_ANG_LEFT: -1
   response: 7E8046210ED31
 - expected_values:
-    ASCENT_EXH_VVT_RETARD_ANG_LEFT: 46
-  response: 7E8046210ED60
+    ASCENT_EXH_VVT_RETARD_ANG_LEFT: 47
+  response: 7E8046210ED61

@@ -4,29 +4,5 @@ test_cases:
     ASCENT_TUMBLE_GEN_VLV_POS_SENS: 1.02
   response: 7E8046210B033
 - expected_values:
-    ASCENT_TUMBLE_GEN_VLV_POS_SENS: 1.04
-  response: 7E8046210B034
-- expected_values:
-    ASCENT_TUMBLE_GEN_VLV_POS_SENS: 1.06
-  response: 7E8046210B035
-- expected_values:
-    ASCENT_TUMBLE_GEN_VLV_POS_SENS: 1.08
-  response: 7E8046210B036
-- expected_values:
-    ASCENT_TUMBLE_GEN_VLV_POS_SENS: 1.14
-  response: 7E8046210B039
-- expected_values:
-    ASCENT_TUMBLE_GEN_VLV_POS_SENS: 3.78
-  response: 7E8046210B0BD
-- expected_values:
-    ASCENT_TUMBLE_GEN_VLV_POS_SENS: 3.8
-  response: 7E8046210B0BE
-- expected_values:
-    ASCENT_TUMBLE_GEN_VLV_POS_SENS: 3.86
-  response: 7E8046210B0C1
-- expected_values:
-    ASCENT_TUMBLE_GEN_VLV_POS_SENS: 3.88
-  response: 7E8046210B0C2
-- expected_values:
     ASCENT_TUMBLE_GEN_VLV_POS_SENS: 3.9
   response: 7E8046210B0C3

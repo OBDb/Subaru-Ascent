@@ -5,3 +5,13 @@ test_cases:
   response: |-
     7E8100962101E338400
     7E8210060EF00000000
+- expected_values:
+    ASCENT_TRIP_CNT: 13189
+  response: |-
+    7E8100962101E338500
+    7E82100010D00000000
+- expected_values:
+    ASCENT_TRIP_CNT: 13189
+  response: |-
+    7E8100962101E338500
+    7E821008DD200000000
