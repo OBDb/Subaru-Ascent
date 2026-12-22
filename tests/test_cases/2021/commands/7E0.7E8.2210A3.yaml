@@ -4,5 +4,5 @@ test_cases:
     ASCENT_FUEL_INJ_1_WIDTH: 0.512
   response: 7E8046210A302
 - expected_values:
-    ASCENT_FUEL_INJ_1_WIDTH: 3.328
-  response: 7E8046210A30D
+    ASCENT_FUEL_INJ_1_WIDTH: 3.584
+  response: 7E8046210A30E

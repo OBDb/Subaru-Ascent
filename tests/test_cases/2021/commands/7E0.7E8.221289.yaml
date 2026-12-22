@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221289
 test_cases:
 - expected_values:
-    ASCENT_IDLE_MAF: 5.08
-  response: 7E80562128901FC
+    ASCENT_IDLE_MAF: 4.75
+  response: 7E80562128901DB
 - expected_values:
     ASCENT_IDLE_MAF: 5.11
   response: 7E80562128901FF

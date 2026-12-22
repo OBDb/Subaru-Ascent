@@ -4,5 +4,5 @@ test_cases:
     ASCENT_EXH_VVT_RETARD_TGT: 0
   response: '7E80462129132'
 - expected_values:
-    ASCENT_EXH_VVT_RETARD_TGT: 43
-  response: 7E8046212915D
+    ASCENT_EXH_VVT_RETARD_TGT: 46
+  response: '7E80462129160'
